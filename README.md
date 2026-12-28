@@ -5,7 +5,8 @@
 [Portfolio](https://vinayak-palve-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vinayak-palve-60279a220/) · [Email](mailto:vinayak.palve02@gmail.com)
 
 ## What I work on
-
+- System design for multi-tenant workflow platforms: tracking engines, access control and audit logs
+- LLM features with OpenAI and Claude APIs
 - Backend services and REST APIs for academic ERP platforms used by multiple institutions
 - Bulk data ingestion pipelines that process large Excel datasets
 - Query and API performance on 50k+ academic records
