@@ -1,11 +1,11 @@
 # Hi, I'm Vinayak Palve
 
-| Backend | Node.js, Express.js, Fastify, REST APIs |
-| AI | OpenAI API, Claude API, prompt engineering |
+**Backend-focused full-stack developer** with 3.5+ years of experience building production systems in Node.js and TypeScript. Based in Pune, India.
 
 [Portfolio](https://vinayak-palve-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vinayak-palve-60279a220/) · [Email](mailto:vinayak.palve02@gmail.com)
 
 ## What I work on
+
 - System design for multi-tenant workflow platforms: tracking engines, access control and audit logs
 - LLM features with OpenAI and Claude APIs
 - Backend services and REST APIs for academic ERP platforms used by multiple institutions
@@ -23,7 +23,8 @@
 | Area | Tools |
 | --- | --- |
 | Languages | JavaScript (ES6+), TypeScript, Python |
-| Backend | Node.js, Express.js, REST APIs |
+| Backend | Node.js, Express.js, Fastify, REST APIs |
+| AI | OpenAI API, Claude API, prompt engineering |
 | Databases | MongoDB, PostgreSQL, Redis |
 | Frontend | React.js, Next.js, Vue.js |
 | Cloud and tools | AWS S3, DigitalOcean, Git, Linux, Postman |
