@@ -1,6 +1,7 @@
 # Hi, I'm Vinayak Palve
 
-**Backend-focused full-stack developer** with 3.5+ years of experience building production systems in Node.js and TypeScript. Based in Pune, India.
+| Backend | Node.js, Express.js, Fastify, REST APIs |
+| AI | OpenAI API, Claude API, prompt engineering |
 
 [Portfolio](https://vinayak-palve-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vinayak-palve-60279a220/) · [Email](mailto:vinayak.palve02@gmail.com)
 
